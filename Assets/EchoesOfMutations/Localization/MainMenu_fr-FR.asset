@@ -30,6 +30,18 @@ MonoBehaviour:
     m_Localized: 'options '
     m_Metadata:
       m_Items: []
+  - m_Id: 702089871360
+    m_Localized: Langue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 702089871361
+    m_Localized: Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 702089871362
+    m_Localized: Retour
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

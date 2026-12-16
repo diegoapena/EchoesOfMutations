@@ -62,7 +62,7 @@ public class GameUI : MonoBehaviour
     }
     public void GotoMenu()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("EMMenu");
-        UIManager.Instance.gameObject.SetActive(true);
     }
 }

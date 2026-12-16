@@ -1,0 +1,54 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:l="UnityEngine.Localization">
+    <Style src="EMMenu.uss" />
+    <ui:VisualElement name="menu" class="menu">
+        <ui:VisualElement name="menu-background" class="menu-background" picking-mode="Ignore" />
+        <ui:VisualElement name="menu-shade" class="menu-shade" picking-mode="Ignore" />
+        <ui:VisualElement name="menu-title" class="menu-title" picking-mode="Ignore" />
+        <ui:VisualElement name="menu-buttons" class="menu-buttons">
+            <ui:Button name="play" text="Jugar" class="menu-button menu-action play-button">
+                <Bindings>
+                    <l:LocalizedString property="text" table="MainMenu" entry="PlayButtom" />
+                </Bindings>
+            </ui:Button>
+            <ui:Button name="options" text="Opciones" class="menu-button menu-action options-button">
+                <Bindings>
+                    <l:LocalizedString property="text" table="MainMenu" entry="EntitiesButtom" />
+                </Bindings>
+            </ui:Button>
+            <ui:Button name="exit" text="Salir" class="menu-button menu-action exit-button">
+                <Bindings>
+                    <l:LocalizedString property="text" table="MainMenu" entry="ExitButtom" />
+                </Bindings>
+            </ui:Button>
+        </ui:VisualElement>
+        <ui:VisualElement name="options-panel" class="options-panel" style="display: none;">
+            <ui:VisualElement class="options-content">
+                <ui:Label text="Opciones" class="options-title">
+                    <Bindings>
+                        <l:LocalizedString property="text" table="MainMenu" entry="EntitiesButtom" />
+                    </Bindings>
+                </ui:Label>
+                <ui:Label text="Idioma" class="options-label">
+                    <Bindings>
+                        <l:LocalizedString property="text" table="MainMenu" entry="Language" />
+                    </Bindings>
+                </ui:Label>
+                <ui:VisualElement class="language-buttons">
+                    <ui:Button name="spanish" text="Español" class="menu-button language-button" />
+                    <ui:Button name="english" text="English" class="menu-button language-button" />
+                    <ui:Button name="french" text="Français" class="menu-button language-button" />
+                </ui:VisualElement>
+                <ui:Slider name="volume" label="Volumen" low-value="0" high-value="1" class="volume-slider">
+                    <Bindings>
+                        <l:LocalizedString property="label" table="MainMenu" entry="Volume" />
+                    </Bindings>
+                </ui:Slider>
+                <ui:Button name="back" text="Volver" class="menu-button menu-action back-button">
+                    <Bindings>
+                        <l:LocalizedString property="text" table="MainMenu" entry="Back" />
+                    </Bindings>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

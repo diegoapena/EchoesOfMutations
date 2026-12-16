@@ -1,0 +1,167 @@
+.menu {
+    flex-grow: 1;
+    overflow: hidden;
+    background-color: rgb(9, 7, 7);
+}
+
+.menu-background {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -296px;
+    right: 181px;
+    background-image: url("project://database/Assets/EchoesOfMutations/Sprites/Copilot_20260610_094402.png?fileID=-2129243396&guid=117f8970f47876b43802838a8e8ec65e&type=3#Copilot_20260610_094402_0");
+    background-size: 100% 100%;
+    -unity-background-image-tint-color: rgb(222, 201, 201);
+}
+
+.menu-shade {
+    position: absolute;
+    top: 50%;
+    right: -286px;
+    width: 760px;
+    height: 1249px;
+    margin-top: -581px;
+    rotate: 15deg;
+    background-color: rgb(9, 7, 7);
+}
+
+.menu-title {
+    position: absolute;
+    top: 27px;
+    right: 0;
+    width: 1193px;
+    max-width: 100%;
+    height: 589px;
+    background-image: url("project://database/Assets/EchoesOfMutations/Sprites/letras.png?fileID=-1288324523&guid=de91190ce52a6a6419dcc36539045eb2&type=3#letras_0");
+    background-size: 100% 100%;
+    -unity-background-image-tint-color: rgb(102, 172, 103);
+}
+
+.menu-buttons {
+    position: absolute;
+    top: 57%;
+    right: 22px;
+    width: 484px;
+    max-width: 90%;
+    align-items: center;
+}
+
+.menu-button {
+    margin: 0;
+    border-width: 0;
+    border-radius: 0;
+    -unity-text-align: middle-center;
+    scale: 1;
+    transition-property: scale, -unity-background-image-tint-color;
+    transition-duration: 160ms;
+    transition-timing-function: ease-out;
+}
+
+.menu-button:hover {
+    scale: 1.045;
+    -unity-background-image-tint-color: rgb(234, 245, 221);
+}
+
+.menu-button:focus {
+    -unity-background-image-tint-color: rgb(234, 245, 221);
+}
+
+.menu-button:active {
+    scale: 0.985;
+    -unity-background-image-tint-color: rgb(204, 215, 191);
+}
+
+.menu-action {
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("project://database/Assets/EchoesOfMutations/Sprites/image-removebg-preview%20%285%29.png?fileID=-110594690&guid=39d903d2eccbfb44eb9ff77ccad58242&type=3#image-removebg-preview%20%285%29_0");
+    background-size: 100% 100%;
+    -unity-background-image-tint-color: white;
+    -unity-font: url("../FuenteLetras/HelpMe.ttf");
+    -unity-font-definition: initial;
+    font-size: 72px;
+    color: black;
+    padding: 0 65px 0 0;
+    max-width: 100%;
+}
+
+.play-button {
+    width: 413px;
+    height: 101px;
+    margin-bottom: 46px;
+}
+
+.options-button {
+    width: 484px;
+    height: 120px;
+    margin-bottom: 17px;
+    font-size: 66px;
+}
+
+.exit-button {
+    width: 396px;
+    height: 106px;
+}
+
+.options-panel {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.82);
+    color: white;
+}
+
+.options-content {
+    width: 620px;
+    max-width: 92%;
+}
+
+.options-title {
+    margin: 0 0 62px;
+    -unity-font: url("../FuenteLetras/HelpMe.ttf");
+    -unity-font-definition: initial;
+    font-size: 82px;
+}
+
+.options-label,
+.volume-slider {
+    font-size: 34px;
+}
+
+.language-buttons {
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 12px 0 48px;
+}
+
+.language-button {
+    width: 30%;
+    height: 65px;
+    background-color: rgb(56, 63, 52);
+    color: white;
+    font-size: 25px;
+}
+
+.language-button:hover,
+.language-button:focus {
+    background-color: rgb(79, 94, 73);
+}
+
+.volume-slider {
+    min-height: 50px;
+    margin-bottom: 62px;
+}
+
+.volume-slider > .unity-base-field__input {
+    min-width: 0;
+}
+
+.back-button {
+    width: 340px;
+    height: 92px;
+    font-size: 57px;
+}
