@@ -2,36 +2,24 @@ using UnityEngine;
 
 public class Collition : MonoBehaviour
 {
-    
-   
-    private void OnEnable()
-    {
-        TestCinematicMutant.OnMoveMutant += GameManager.Instance.mutantCinematic.MoveMutant;
-    }
-    private void OnDisable()
-    {
-        TestCinematicMutant.OnMoveMutant -= GameManager.Instance.mutantCinematic.MoveMutant;
-    }
-    void Start()
-    {
-        
-    }
+    private bool crossingStarted;
 
-    
-    void Update()
+    private void OnTriggerEnter(Collider other)
     {
-        
-    }
+        if (crossingStarted || !other.CompareTag("Car"))
+            return;
 
-    private void OnTriggerStay(Collider other)
-    {
+        var manager = GameManager.Instance;
+        if (manager == null || manager.car == null || manager.mutantCinematic == null ||
+            other.attachedRigidbody == null || other.attachedRigidbody.gameObject != manager.car.gameObject)
+            return;
 
-        if (other.CompareTag("Car"))
-        {
-            GameManager.Instance.mutantCinematic.gameObject.SetActive(true);
-            GameManager.Instance.car.speed = 10;           
-            TestCinematicMutant.OnMoveMutant?.Invoke();          
-            Debug.Log("Collition Detected");
-        }
+        crossingStarted = true;
+        var deer = manager.mutantCinematic;
+        deer.gameObject.SetActive(true);
+        manager.car.speed = 10f;
+
+        // The trigger keeps the sequence running after the deer and car are disabled.
+        StartCoroutine(deer.PlayCrossing(manager.car.gameObject));
     }
 }
